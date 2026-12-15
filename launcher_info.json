@@ -1,7 +1,7 @@
 {
-  "notes": "⚔️ **Yu-Gi-Oh! The Last Champion v1.6.2**\n\n- 📱 **Otimização Pesada para Android:**\n  - Nebulosa do campo otimizada para rodar ~38x mais leve na GPU mobile (`SubViewport` 640×360 com filtro linear e shader de 6 avaliações FBM).\n  - Shaders de *Dark Hole* e *Foguinho* otimizados para mobile, com contagem reduzida de partículas em celulares.\n  - Artes das 1.617 cartas otimizadas com limite de 512px e compressão WebP, reduzindo o APK de **656 MB para 315.4 MB** (e o pacote Windows de **675 MB para 359.6 MB**).\n  - Export Android focado em `arm64-v8a` e remoção de imagens não utilizadas.",
+  "notes": "⚔️ **Yu-Gi-Oh! The Last Champion v1.6.3**\n\n- **Correção de Travamento em Duelo:** Corrigido deadlock na fila de animações (`_activation_anim_running` / `_await_tween_safe`) e esperas de `Tween.finished` em `dueling_field.gd`, `ai_opponent.gd` e `battle_manager.gd` que podiam travar todas as ações do jogador.\n- **Caminho da Glória (Temporariamente Bloqueado) & Novo NPC Mordrak:**\n  - Evento **Caminho da Glória** travado temporariamente (`EVENT_LOCKED`) exibindo o novo duelista **Mordrak**, seu deck de Feras Primordiais (`boss_mordrak.json`) e a carta **Obelisk the Tormentor** como recompensa de 500 vitórias.\n  - Corrigida a atualização das metas de 400 e 500 vitórias no modal para refletir as recompensas do boss ativo.\n  - Centralização das artes dos NPCs **Kyrios**, **Kiosuke** e **Mordrak** sobre o fundo da nebulosa, além do ajuste de centralização do modal.\n- **Editor de Deck:** Removidos os emojis dos filtros e da barra de busca.",
   "whatsapp": "https://wa.me/5585991584065?text=Ol%C3%A1%2C%20gostaria%20de%20comprar%20o%20vip%20do%20The%20Last%20Champion",
   "discord": "https://discord.gg/fAk98uZU32",
   "youtube": "https://www.youtube.com/@lk-gamer-dev",
-  "version": "1.6.2"
+  "version": "1.6.3"
 }
