@@ -1,7 +1,7 @@
 {
-  "notes": "⚔️ **Yu-Gi-Oh! The Last Champion v1.6.7**\n\n- 🏆 **Torneio Elite:** ao fim de cada duelo, a tela de resultado mostra só o botão **CONTINUAR**. Vencendo, você segue para o próximo duelista; perdendo, o torneio termina. Não dá mais para repetir o duelo nem editar o deck no meio do torneio.",
+  "notes": "⚔️ **Yu-Gi-Oh! The Last Champion v1.6.8**\n\n- 🏆 **Torneio Elite:** os duelistas do Elite não aparecem mais no Duelo Livre. Quem já tinha esses NPCs na lista (com nomes como `elite_siegfried`) vai vê-los sumir automaticamente ao abrir o jogo.",
   "whatsapp": "https://wa.me/5585991584065?text=Ol%C3%A1%2C%20gostaria%20de%20comprar%20o%20vip%20do%20The%20Last%20Champion",
   "discord": "https://discord.gg/fAk98uZU32",
   "youtube": "https://www.youtube.com/@lk-gamer-dev",
-  "version": "1.6.7"
+  "version": "1.6.8"
 }
