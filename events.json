@@ -25,7 +25,7 @@
       "end_time": 1792520322
     }
   },
-  "last_updated": 1798211003,
+  "last_updated": 1798834787,
   "direct_gifts": [
     {
       "gift_id": "dgift_1797523523_TLC_AND_A1CC_B0D2",
@@ -108,6 +108,28 @@
       "active": true,
       "end_time": 0,
       "created_at": 1798211003
+    },
+    "479dc9ce8196ed39c858133ddcf8c0c0a1fbe15fdb7b62ab5fd7f1278367363e": {
+      "starships": 1000,
+      "fragmentos": 200,
+      "coins": 0,
+      "vip_tickets": 10,
+      "gems": 0,
+      "cards": [
+        {
+          "card_name": "Carta aleatória de nível 6",
+          "level": 6,
+          "amount": 1
+        },
+        {
+          "card_name": "Carta aleatória de nível 7",
+          "level": 7,
+          "amount": 1
+        }
+      ],
+      "active": true,
+      "end_time": 0,
+      "created_at": 1798830727
     }
   }
 }
